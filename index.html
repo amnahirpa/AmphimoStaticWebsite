@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Amphimo | One Fabric. Every Environment.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    :root{
+      --bg:#FFFFFF;
+      --card:#DFE9ED;
+      --card-2:#E7EEF1;
+      --green:#42774D;
+      --green-light:#9ECAA6;
+      --white:#022B39;
+      --muted:#286380;
+      --line:rgba(255,255,255,0.08);
+    }
+
+    body{
+      font-family:'Inter', sans-serif;
+      background:var(--bg);
+      color:var(--white);
+      line-height:1.5;
+    }
+
+    a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    .container{
+      width:min(1180px, 92%);
+      margin:auto;
+    }
+
+    /* NAVBAR */
+
+    nav{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(255,255,255,1);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--line);
+    }
+
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:20px 0;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      font-size:1.5rem;
+      font-weight:800;
+      color:var(--green);
+    }
+
+    .logo-icon{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+      background:var(--green);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--bg);
+      font-weight:900;
+      font-size:1.2rem;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:32px;
+      color:var(--muted);
+    }
+
+    .nav-links a:hover{
+      color:var(--white);
+    }
+
+    .btn{
+      background:var(--green);
+      color:var(--bg);
+      padding:14px 22px;
+      border-radius:999px;
+      font-weight:700;
+      transition:0.25s;
+    }
+
+    .btn:hover{
+      transform:translateY(-2px);
+      background:var(--green-light);
+    }
+
+    /* HERO */
+
+    .hero{
+      padding:90px 0 70px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.1fr 1fr;
+      gap:60px;
+      align-items:center;
+    }
+
+    .eyebrow{
+      color:var(--green);
+      font-weight:700;
+      margin-bottom:16px;
+      text-transform:uppercase;
+      letter-spacing:1px;
+    }
+
+    h1{
+      font-size:4rem;
+      line-height:1.05;
+      margin-bottom:24px;
+    }
+
+    .hero p{
+      color:var(--muted);
+      font-size:1.1rem;
+      margin-bottom:32px;
+      max-width:620px;
+    }
+
+    .hero-actions{
+      display:flex;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    .btn-secondary{
+      border:1px solid var(--line);
+      color:var(--white);
+      background:transparent;
+    }
+
+    .hero-card{
+      background:linear-gradient(180deg, var(--card-2), var(--card));
+      border-radius:28px;
+      padding:40px;
+      border:1px solid var(--line);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-card::after{
+      content:'';
+      position:absolute;
+      width:260px;
+      height:260px;
+      background:radial-gradient(circle, rgba(121,195,106,0.25), transparent 70%);
+      right:-80px;
+      top:-80px;
+    }
+
+    .hero-card h3{
+      color:var(--green);
+      margin-bottom:20px;
+      font-size:1.3rem;
+    }
+
+    .feature-list{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    .feature{
+      border-left:3px solid var(--green);
+      padding-left:16px;
+    }
+
+    .feature strong{
+      display:block;
+      margin-bottom:4px;
+    }
+
+    /* SECTION */
+
+    section{
+      padding:80px 0;
+    }
+
+    .section-title{
+      font-size:2.5rem;
+      margin-bottom:18px;
+    }
+
+    .section-sub{
+      color:var(--muted);
+      max-width:800px;
+      margin-bottom:50px;
+    }
+
+    /* PROBLEM */
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:24px;
+    }
+
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:28px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-6px);
+      border-color:rgba(121,195,106,0.4);
+    }
+
+    .card-icon{
+      width:62px;
+      height:62px;
+      border-radius:16px;
+      background:rgba(121,195,106,0.15);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--green);
+      font-size:1.5rem;
+      margin-bottom:22px;
+    }
+
+    .card h3{
+      margin-bottom:14px;
+      font-size:1.2rem;
+    }
+
+    .card p{
+      color:var(--muted);
+    }
+
+    /* TECH */
+
+    .tech-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .tech-box{
+      background:var(--card);
+      border-radius:24px;
+      padding:30px;
+      border:1px solid var(--line);
+    }
+
+    .tech-box h4{
+      color:var(--green);
+      margin-bottom:18px;
+      font-size:1.1rem;
+    }
+
+    .tech-box ul{
+      list-style:none;
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+
+    .tech-box li{
+      color:var(--muted);
+    }
+
+    /* PRODUCT */
+
+    .product{
+      background:linear-gradient(180deg, rgba(192,212,220,1), rgba(255,255,255,1));
+      border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .fabric-visual{
+      background:linear-gradient(25deg, #c0d4dc, #022B3A);
+      height:360px;
+      border-radius:36px;
+      position:relative;
+      overflow:hidden;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .fabric{
+      width:78%;
+      height:180px;
+      background:linear-gradient(135deg, #8bd676, #3b7e5f);
+      border-radius:120px 40px 120px 40px;
+      transform:rotate(-10deg);
+      box-shadow:0 20px 50px rgba(0,0,0,0.35);
+      position:relative;
+    }
+
+    .fabric::after{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 20% 40%, rgba(255,255,255,0.5) 1px, transparent 2px),
+        radial-gradient(circle at 60% 30%, rgba(255,255,255,0.45) 1px, transparent 2px),
+        radial-gradient(circle at 75% 60%, rgba(255,255,255,0.45) 1px, transparent 2px);
+      background-size:70px 70px;
+      opacity:0.6;
+    }
+
+    .product-points{
+      margin-top:28px;
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+
+    .point{
+      background:var(--card);
+      padding:18px;
+      border-radius:18px;
+      border:1px solid var(--line);
+    }
+
+    .point strong{
+      color:var(--green);
+      display:block;
+      margin-bottom:8px;
+    }
+
+    /* STATS */
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .stat{
+      background:var(--card);
+      border-radius:24px;
+      padding:32px;
+      border:1px solid var(--line);
+    }
+
+    .stat h3{
+      color:var(--green);
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .stat p{
+      color:var(--muted);
+    }
+
+    /* MARKETS */
+
+    .markets{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:24px;
+    }
+
+    .market{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:28px;
+    }
+
+    .market h4{
+      color:var(--green);
+      margin-bottom:12px;
+      font-size:1.3rem;
+    }
+
+    .market ul{
+      padding-left:18px;
+      color:var(--muted);
+    }
+
+    /* CTA */
+
+    .cta{
+      text-align:center;
+      padding:100px 0;
+    }
+
+    .cta-box{
+      background:linear-gradient(180deg, var(--card-2), var(--card));
+      border-radius:32px;
+      padding:70px 40px;
+      border:1px solid var(--line);
+    }
+
+    .cta h2{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    .cta p{
+      color:var(--muted);
+      max-width:720px;
+      margin:0 auto 34px;
+    }
+
+    .email{
+      font-size:1.4rem;
+      color:var(--white);
+      font-weight:700;
+      margin-top:20px;
+      display:inline-block;
+      text-decoration:none;
+    }
+
+    footer{
+      padding:30px 0 60px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+    }
+
+    .footer-inner{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:980px){
+
+      h1{
+        font-size:3rem;
+      }
+
+      .hero-grid,
+      .product-grid,
+      .cards,
+      .tech-grid,
+      .stats,
+      .markets{
+        grid-template-columns:1fr;
+      }
+
+      .nav-links{
+        display:none;
+      }
+    }
+
+    @media(max-width:640px){
+
+      h1{
+        font-size:2.4rem;
+      }
+
+      .section-title{
+        font-size:2rem;
+      }
+
+      .cta h2{
+        font-size:2.2rem;
+      }
+
+      .product-points{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+
+  <nav>
+    <div class="container nav-inner">
+
+      <div class="logo">
+        <!-- <div class="logo-icon">A</div> -->
+	<img src="AmphimoLogo.png" alt="Green Logo" width="50" height="50">
+        amphimo
+      </div>
+
+      <div class="nav-links">
+        <a href="#technology">Technology</a>
+        <a href="#product">Product</a>
+	<a href="#opportunity">Opportunity</a>        
+	<a href="#markets">Markets</a>
+	<a href="#cta">Contact</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+
+  <header class="hero">
+    <div class="container hero-grid">
+
+      <div>
+        <div class="eyebrow">One Fabric. Every Environment.</div>
+
+        <h1>
+          Adaptive textiles engineered for dynamic environments.
+        </h1>
+
+        <p>
+          Amphimo is redefining performance fabrics with textiles that intelligently adapt to humidity, temperature, and environmental conditions in real time.
+        </p>
+
+      </div>
+
+
+      <div class="hero-card">
+        <h3>Waterproof Breathable Textile</h3>
+
+        <div class="feature-list">
+
+          <div class="feature">
+            <strong>Dynamic Pore Control</strong>
+            Textile permeability shifts in response to moisture.
+          </div>
+
+          <div class="feature">
+            <strong>On-Demand Weather Protection</strong>
+            Breathable when dry, waterproof when wet.
+          </div>
+
+          <div class="feature">
+            <strong>Seamless Manufacturing</strong>
+            Integrates into current textile production systems.
+          </div>
+
+          <div class="feature">
+            <strong>Sustainable Innovation</strong>
+            Reduces dependence on toxic, forever chemicals.
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- PROBLEM -->
+
+  <section>
+    <div class="container">
+
+      <h2 class="section-title">
+        The Legacy Fabric Problem
+      </h2>
+
+      <p class="section-sub">
+        Existing waterproof fabrics force tradeoffs between comfort,
+        protection, breathability, and sustainability.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-icon">🧥</div>
+          <h3>Performance Failure</h3>
+          <p>
+            25% of waterproof jackets fail to keep consumers dry
+            over time.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌬️</div>
+          <h3>Breathability Myth</h3>
+          <p>
+            85% of “waterproof breathable” jackets are not
+            truly breathable under typical environmental conditions.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚠️</div>
+          <h3>Chemical Hazard</h3>
+          <p>
+            75% of water-resistant products contain toxic, forever
+            chemicals that are being increasingly regulated globally.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY -->
+
+  <section id="technology">
+    <div class="container">
+
+      <h2 class="section-title">
+        Adaptive Textile Platform Technology
+      </h2>
+
+      <p class="section-sub">
+        Amphimo textiles respond to numerous environmental stimuli.
+      </p>
+
+      <div class="tech-grid">
+
+        <div class="tech-box">
+          <h4>Environmental Stimuli</h4>
+
+          <ul>
+            <li>• pH</li>
+            <li>• Temperature</li>
+            <li>• Electricity</li>
+            <li>• Light</li>
+            <li>• Humidity</li>
+            <li>• Magnetism</li>
+          </ul>
+        </div>
+
+        <div class="tech-box">
+          <h4>Key Capabilities</h4>
+
+          <ul>
+            <li>• Rapid response systems</li>
+            <li>• Passive shifting structure</li>
+            <li>• Eco-friendly materials</li>
+            <li>• Easy product maintenance</li>
+          </ul>
+        </div>
+
+        <div class="tech-box">
+          <h4>Manufacturing Integration</h4>
+
+          <ul>
+            <li>• Integrates into existing textile manufacturing</li>
+            <li>• Versatile material compatibility</li>
+            <li>• Market-specific customization</li>
+            <li>• Scalable production pathways</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+
+  <section class="product" id="product">
+    <div class="container product-grid">
+
+      <div class="fabric-visual">
+        <!-- <div class="fabric"></div> -->
+	<img src="textile-image.png" alt="Adaptive waterproof breathable textile" width="600" height="400">
+      </div>
+
+      <div>
+
+        <div class="eyebrow">First Product</div>
+
+        <h2 class="section-title">
+          Waterproof Breathable Textile
+        </h2>
+
+        <p class="section-sub">
+          A waterproof, breathable textile that dynamically adjusts
+          permeability based on moisture exposure. The material
+          alternates between breathable open-pore and waterproof
+          closed-pore states.
+        </p>
+
+        <div class="product-points">
+
+          <div class="point">
+            <strong>Open-Pore Mode</strong>
+            Enhanced breathability and airflow during dry conditions.
+          </div>
+
+          <div class="point">
+            <strong>Closed-Pore Mode</strong>
+            Increased waterproof protection during precipitation.
+          </div>
+
+          <div class="point">
+            <strong>Dynamic Protection</strong>
+            Real-time environmental adaptation without energy inputs.
+          </div>
+
+          <div class="point">
+            <strong>Superior Comfort</strong>
+            Reduced overheating and moisture buildup.
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OPPORTUNITY -->
+
+  <section id="opportunity">
+    <div class="container">
+
+      <h2 class="section-title">
+        Venture Opportunity
+      </h2>
+
+      <p class="section-sub">
+        Amphimo targets multiple high-growth industries with
+        scalable platform technology and regulatory tailwinds.
+      </p>
+
+      <div class="stats">
+
+        <div class="stat">
+          <h3>$330M+</h3>
+          <p>
+            Annual R&D spending by top outdoor apparel companies.
+          </p>
+        </div>
+
+        <div class="stat">
+          <h3>$22B+</h3>
+          <p>
+            Global market opportunity in high-performance outerwear.
+          </p>
+        </div>
+
+        <div class="stat">
+          <h3>Regulatory Shift</h3>
+          <p>
+            Forever chemical bans are accelerating demand
+            for safer textile technologies worldwide.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKETS -->
+
+
+  <section id="markets">
+  
+
+    <div class="container">
+
+      <h2 class="section-title">
+        Early Entry Markets
+      </h2>
+
+      <p class="section-sub">
+        Amphimo’s adaptive materials platform can expand across
+        healthcare, apparel, construction, and industrial markets.
+      </p>
+
+
+      <div class="markets">
+
+        <div class="market">
+          <h4>Medical: Protective, breathable medical wear</h4>
+          <ul>
+            <li>Patient comfort</li>
+            <li>Skin protection</li>
+            <li>Reduced irritation & contamination risk</li>
+          </ul>
+        </div>
+
+        <div class="market">
+          <h4>Outdoor Gear: Dynamic jackets & shells</h4>
+          <ul>
+            <li>User safety</li>
+            <li>Temperature regulation</li>
+            <li>Reduced camping packing weight</li>
+          </ul>
+        </div>
+
+        <div class="market">
+          <h4>Construction: Ventilated, waterproof building materials</h4>
+          <ul>
+            <li>Weather protection</li>
+            <li>Mold reduction</li>
+            <li>Improved energy-efficiency</li>
+          </ul>
+        </div>
+
+	<div class="market">
+          <h4>Agriculture: Weather resistant textiles</h4>
+          <ul>
+            <li>Moisture control</li>
+            <li>Weather protection</li>
+            <li>Environmentally friendly</li>
+          </ul>
+        </div>
+
+	<div class="market">
+          <h4>Filtration: Dynamic pore-sized filters</h4>
+          <ul>
+            <li>Tailored filtering</li>
+            <li>Toxin free cleaning</li>
+            <li>Long-lasting</li>
+          </ul>
+        </div>
+
+        <div class="market">
+          <h4>Furniture: Comfortable protective covers</h4>
+          <ul>
+            <li>Lasting comfort</li>
+            <li>Moisture protection</li>
+            <li>Temperature regulation</li>
+          </ul>
+        </div>
+
+
+      </div>
+    </div>
+
+      </div>
+    </header>
+  </section>
+
+  <!-- CTA -->
+
+  <section class="cta" id="cta">
+    <div class="container">
+
+      <div class="cta-box">
+
+        <h2>
+          Building the Future of Adaptive Fabrics
+        </h2>
+
+        <p>
+          Amphimo is seeking strategic partners, collaborators,
+          manufacturers, researchers, and forward-thinking investors
+          interested in the future of adaptive textile technology.
+        </p>
+
+        <p>
+          To discuss partnerships, pilot programs, licensing,
+          or investment opportunities, reach out directly:
+        </p>
+
+        <a class="email" href="mailto:info@amphimo.com">
+          info@amphimo.com
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="container footer-inner">
+
+      <div>
+        © 2026 Amphimo. All rights reserved.
+      </div>
+
+      <div>
+        One Fabric. Every Environment.
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
