@@ -108,6 +108,25 @@
       background:var(--green-light);
     }
 
+    #lang-toggle{
+      background:transparent;
+      border:1px solid var(--muted);
+      color:var(--muted);
+      border-radius:999px;
+      padding:6px 16px;
+      font-family:'Inter', sans-serif;
+      font-size:0.8rem;
+      font-weight:700;
+      cursor:pointer;
+      letter-spacing:0.5px;
+      transition:0.2s;
+    }
+
+    #lang-toggle:hover{
+      border-color:var(--green);
+      color:var(--green);
+    }
+
     /* HERO */
 
     .hero{
@@ -511,12 +530,14 @@
       </div>
 
       <div class="nav-links">
-        <a href="#technology">Technology</a>
-        <a href="#product">Product</a>
-	<a href="#opportunity">Opportunity</a>        
-	<a href="#markets">Markets</a>
-	<a href="#cta">Contact</a>
+        <a href="#technology" data-i18n="nav.technology">Technology</a>
+        <a href="#product" data-i18n="nav.product">Product</a>
+	<a href="#opportunity" data-i18n="nav.opportunity">Opportunity</a>
+	<a href="#markets" data-i18n="nav.markets">Markets</a>
+	<a href="#cta" data-i18n="nav.contact">Contact</a>
       </div>
+
+      <button id="lang-toggle" aria-label="Passer en français">FR</button>
 
     </div>
   </nav>
@@ -527,13 +548,13 @@
     <div class="container hero-grid">
 
       <div>
-        <div class="eyebrow">One Fabric. Every Environment.</div>
+        <div class="eyebrow" data-i18n="hero.eyebrow">One Fabric. Every Environment.</div>
 
-        <h1>
+        <h1 data-i18n="hero.h1">
           Adaptive textiles engineered for dynamic environments.
         </h1>
 
-        <p>
+        <p data-i18n="hero.description">
           Amphimo is redefining performance fabrics with textiles that intelligently adapt to humidity, temperature, and environmental conditions in real time.
         </p>
 
@@ -541,28 +562,28 @@
 
 
       <div class="hero-card">
-        <h3>Waterproof Breathable Textile</h3>
+        <h3 data-i18n="hero.card.title">Waterproof Breathable Textile</h3>
 
         <div class="feature-list">
 
           <div class="feature">
-            <strong>Dynamic Pore Control</strong>
-            Textile permeability shifts in response to moisture.
+            <strong data-i18n="hero.feature1.title">Dynamic Pore Control</strong>
+            <span data-i18n="hero.feature1.desc">Textile permeability shifts in response to moisture.</span>
           </div>
 
           <div class="feature">
-            <strong>On-Demand Weather Protection</strong>
-            Breathable when dry, waterproof when wet.
+            <strong data-i18n="hero.feature2.title">On-Demand Weather Protection</strong>
+            <span data-i18n="hero.feature2.desc">Breathable when dry, waterproof when wet.</span>
           </div>
 
           <div class="feature">
-            <strong>Seamless Manufacturing</strong>
-            Integrates into current textile production systems.
+            <strong data-i18n="hero.feature3.title">Seamless Manufacturing</strong>
+            <span data-i18n="hero.feature3.desc">Integrates into current textile production systems.</span>
           </div>
 
           <div class="feature">
-            <strong>Sustainable Innovation</strong>
-            Reduces dependence on toxic, forever chemicals.
+            <strong data-i18n="hero.feature4.title">Sustainable Innovation</strong>
+            <span data-i18n="hero.feature4.desc">Reduces dependence on toxic, forever chemicals.</span>
           </div>
 
         </div>
@@ -576,11 +597,11 @@
   <section>
     <div class="container">
 
-      <h2 class="section-title">
+      <h2 class="section-title" data-i18n="problem.title">
         The Legacy Fabric Problem
       </h2>
 
-      <p class="section-sub">
+      <p class="section-sub" data-i18n="problem.subtitle">
         Existing waterproof fabrics force tradeoffs between comfort,
         protection, breathability, and sustainability.
       </p>
@@ -589,8 +610,8 @@
 
         <div class="card">
           <div class="card-icon">🧥</div>
-          <h3>Performance Failure</h3>
-          <p>
+          <h3 data-i18n="problem.card1.title">Performance Failure</h3>
+          <p data-i18n="problem.card1.desc">
             25% of waterproof jackets fail to keep consumers dry
             over time.
           </p>
@@ -598,17 +619,17 @@
 
         <div class="card">
           <div class="card-icon">🌬️</div>
-          <h3>Breathability Myth</h3>
-          <p>
-            85% of “waterproof breathable” jackets are not
+          <h3 data-i18n="problem.card2.title">Breathability Myth</h3>
+          <p data-i18n="problem.card2.desc">
+            85% of "waterproof breathable" jackets are not
             truly breathable under typical environmental conditions.
           </p>
         </div>
 
         <div class="card">
           <div class="card-icon">⚠️</div>
-          <h3>Chemical Hazard</h3>
-          <p>
+          <h3 data-i18n="problem.card3.title">Chemical Hazard</h3>
+          <p data-i18n="problem.card3.desc">
             75% of water-resistant products contain toxic, forever
             chemicals that are being increasingly regulated globally.
           </p>
@@ -623,48 +644,48 @@
   <section id="technology">
     <div class="container">
 
-      <h2 class="section-title">
+      <h2 class="section-title" data-i18n="tech.title">
         Adaptive Textile Platform Technology
       </h2>
 
-      <p class="section-sub">
+      <p class="section-sub" data-i18n="tech.subtitle">
         Amphimo textiles respond to numerous environmental stimuli.
       </p>
 
       <div class="tech-grid">
 
         <div class="tech-box">
-          <h4>Environmental Stimuli</h4>
+          <h4 data-i18n="tech.box1.title">Environmental Stimuli</h4>
 
           <ul>
-            <li>• pH</li>
-            <li>• Temperature</li>
-            <li>• Electricity</li>
-            <li>• Light</li>
-            <li>• Humidity</li>
-            <li>• Magnetism</li>
+            <li data-i18n="tech.box1.item1">• pH</li>
+            <li data-i18n="tech.box1.item2">• Temperature</li>
+            <li data-i18n="tech.box1.item3">• Electricity</li>
+            <li data-i18n="tech.box1.item4">• Light</li>
+            <li data-i18n="tech.box1.item5">• Humidity</li>
+            <li data-i18n="tech.box1.item6">• Magnetism</li>
           </ul>
         </div>
 
         <div class="tech-box">
-          <h4>Key Capabilities</h4>
+          <h4 data-i18n="tech.box2.title">Key Capabilities</h4>
 
           <ul>
-            <li>• Rapid response systems</li>
-            <li>• Passive shifting structure</li>
-            <li>• Eco-friendly materials</li>
-            <li>• Easy product maintenance</li>
+            <li data-i18n="tech.box2.item1">• Rapid response systems</li>
+            <li data-i18n="tech.box2.item2">• Passive shifting structure</li>
+            <li data-i18n="tech.box2.item3">• Eco-friendly materials</li>
+            <li data-i18n="tech.box2.item4">• Easy product maintenance</li>
           </ul>
         </div>
 
         <div class="tech-box">
-          <h4>Manufacturing Integration</h4>
+          <h4 data-i18n="tech.box3.title">Manufacturing Integration</h4>
 
           <ul>
-            <li>• Integrates into existing textile manufacturing</li>
-            <li>• Versatile material compatibility</li>
-            <li>• Market-specific customization</li>
-            <li>• Scalable production pathways</li>
+            <li data-i18n="tech.box3.item1">• Integrates into existing textile manufacturing</li>
+            <li data-i18n="tech.box3.item2">• Versatile material compatibility</li>
+            <li data-i18n="tech.box3.item3">• Market-specific customization</li>
+            <li data-i18n="tech.box3.item4">• Scalable production pathways</li>
           </ul>
         </div>
 
@@ -684,13 +705,13 @@
 
       <div>
 
-        <div class="eyebrow">First Product</div>
+        <div class="eyebrow" data-i18n="product.eyebrow">First Product</div>
 
-        <h2 class="section-title">
+        <h2 class="section-title" data-i18n="product.title">
           Waterproof Breathable Textile
         </h2>
 
-        <p class="section-sub">
+        <p class="section-sub" data-i18n="product.description">
           A waterproof, breathable textile that dynamically adjusts
           permeability based on moisture exposure. The material
           alternates between breathable open-pore and waterproof
@@ -700,23 +721,23 @@
         <div class="product-points">
 
           <div class="point">
-            <strong>Open-Pore Mode</strong>
-            Enhanced breathability and airflow during dry conditions.
+            <strong data-i18n="product.point1.title">Open-Pore Mode</strong>
+            <span data-i18n="product.point1.desc">Enhanced breathability and airflow during dry conditions.</span>
           </div>
 
           <div class="point">
-            <strong>Closed-Pore Mode</strong>
-            Increased waterproof protection during precipitation.
+            <strong data-i18n="product.point2.title">Closed-Pore Mode</strong>
+            <span data-i18n="product.point2.desc">Increased waterproof protection during precipitation.</span>
           </div>
 
           <div class="point">
-            <strong>Dynamic Protection</strong>
-            Real-time environmental adaptation without energy inputs.
+            <strong data-i18n="product.point3.title">Dynamic Protection</strong>
+            <span data-i18n="product.point3.desc">Real-time environmental adaptation without energy inputs.</span>
           </div>
 
           <div class="point">
-            <strong>Superior Comfort</strong>
-            Reduced overheating and moisture buildup.
+            <strong data-i18n="product.point4.title">Superior Comfort</strong>
+            <span data-i18n="product.point4.desc">Reduced overheating and moisture buildup.</span>
           </div>
 
         </div>
@@ -730,11 +751,11 @@
   <section id="opportunity">
     <div class="container">
 
-      <h2 class="section-title">
+      <h2 class="section-title" data-i18n="opportunity.title">
         Venture Opportunity
       </h2>
 
-      <p class="section-sub">
+      <p class="section-sub" data-i18n="opportunity.subtitle">
         Amphimo targets multiple high-growth industries with
         scalable platform technology and regulatory tailwinds.
       </p>
@@ -743,21 +764,21 @@
 
         <div class="stat">
           <h3>$330M+</h3>
-          <p>
+          <p data-i18n="opportunity.stat1">
             Annual R&D spending by top outdoor apparel companies.
           </p>
         </div>
 
         <div class="stat">
           <h3>$22B+</h3>
-          <p>
+          <p data-i18n="opportunity.stat2">
             Global market opportunity in high-performance outerwear.
           </p>
         </div>
 
         <div class="stat">
-          <h3>Regulatory Shift</h3>
-          <p>
+          <h3 data-i18n="opportunity.stat3.value">Regulatory Shift</h3>
+          <p data-i18n="opportunity.stat3">
             Forever chemical bans are accelerating demand
             for safer textile technologies worldwide.
           </p>
@@ -769,18 +790,16 @@
 
   <!-- MARKETS -->
 
-
   <section id="markets">
-  
 
     <div class="container">
 
-      <h2 class="section-title">
+      <h2 class="section-title" data-i18n="markets.title">
         Early Entry Markets
       </h2>
 
-      <p class="section-sub">
-        Amphimo’s adaptive materials platform can expand across
+      <p class="section-sub" data-i18n="markets.subtitle">
+        Amphimo's adaptive materials platform can expand across
         healthcare, apparel, construction, and industrial markets.
       </p>
 
@@ -788,65 +807,61 @@
       <div class="markets">
 
         <div class="market">
-          <h4>Medical: Protective, breathable medical wear</h4>
+          <h4 data-i18n="markets.medical.title">Medical: Protective, breathable medical wear</h4>
           <ul>
-            <li>Patient comfort</li>
-            <li>Skin protection</li>
-            <li>Reduced irritation & contamination risk</li>
+            <li data-i18n="markets.medical.item1">Patient comfort</li>
+            <li data-i18n="markets.medical.item2">Skin protection</li>
+            <li data-i18n="markets.medical.item3">Reduced irritation & contamination risk</li>
           </ul>
         </div>
 
         <div class="market">
-          <h4>Outdoor Gear: Dynamic jackets & shells</h4>
+          <h4 data-i18n="markets.outdoor.title">Outdoor Gear: Dynamic jackets & shells</h4>
           <ul>
-            <li>User safety</li>
-            <li>Temperature regulation</li>
-            <li>Reduced camping packing weight</li>
+            <li data-i18n="markets.outdoor.item1">User safety</li>
+            <li data-i18n="markets.outdoor.item2">Temperature regulation</li>
+            <li data-i18n="markets.outdoor.item3">Reduced camping packing weight</li>
           </ul>
         </div>
 
         <div class="market">
-          <h4>Construction: Ventilated, waterproof building materials</h4>
+          <h4 data-i18n="markets.construction.title">Construction: Ventilated, waterproof building materials</h4>
           <ul>
-            <li>Weather protection</li>
-            <li>Mold reduction</li>
-            <li>Improved energy-efficiency</li>
+            <li data-i18n="markets.construction.item1">Weather protection</li>
+            <li data-i18n="markets.construction.item2">Mold reduction</li>
+            <li data-i18n="markets.construction.item3">Improved energy-efficiency</li>
           </ul>
         </div>
 
 	<div class="market">
-          <h4>Agriculture: Weather resistant textiles</h4>
+          <h4 data-i18n="markets.agriculture.title">Agriculture: Weather resistant textiles</h4>
           <ul>
-            <li>Moisture control</li>
-            <li>Weather protection</li>
-            <li>Environmentally friendly</li>
+            <li data-i18n="markets.agriculture.item1">Moisture control</li>
+            <li data-i18n="markets.agriculture.item2">Weather protection</li>
+            <li data-i18n="markets.agriculture.item3">Environmentally friendly</li>
           </ul>
         </div>
 
 	<div class="market">
-          <h4>Filtration: Dynamic pore-sized filters</h4>
+          <h4 data-i18n="markets.filtration.title">Filtration: Dynamic pore-sized filters</h4>
           <ul>
-            <li>Tailored filtering</li>
-            <li>Toxin free cleaning</li>
-            <li>Long-lasting</li>
+            <li data-i18n="markets.filtration.item1">Tailored filtering</li>
+            <li data-i18n="markets.filtration.item2">Toxin free cleaning</li>
+            <li data-i18n="markets.filtration.item3">Long-lasting</li>
           </ul>
         </div>
 
         <div class="market">
-          <h4>Furniture: Comfortable protective covers</h4>
+          <h4 data-i18n="markets.furniture.title">Furniture: Comfortable protective covers</h4>
           <ul>
-            <li>Lasting comfort</li>
-            <li>Moisture protection</li>
-            <li>Temperature regulation</li>
+            <li data-i18n="markets.furniture.item1">Lasting comfort</li>
+            <li data-i18n="markets.furniture.item2">Moisture protection</li>
+            <li data-i18n="markets.furniture.item3">Temperature regulation</li>
           </ul>
         </div>
-
 
       </div>
     </div>
-
-      </div>
-    </header>
   </section>
 
   <!-- CTA -->
@@ -856,17 +871,17 @@
 
       <div class="cta-box">
 
-        <h2>
+        <h2 data-i18n="cta.title">
           Building the Future of Adaptive Fabrics
         </h2>
 
-        <p>
+        <p data-i18n="cta.desc1">
           Amphimo is seeking strategic partners, collaborators,
           manufacturers, researchers, and forward-thinking investors
           interested in the future of adaptive textile technology.
         </p>
 
-        <p>
+        <p data-i18n="cta.desc2">
           To discuss partnerships, pilot programs, licensing,
           investment opportunities, or career opportunities, reach out directly:
         </p>
@@ -885,16 +900,249 @@
   <footer>
     <div class="container footer-inner">
 
-      <div>
+      <div data-i18n="footer.copyright">
         © 2026 Amphimo. All rights reserved.
       </div>
 
-      <div>
+      <div data-i18n="footer.tagline">
         One Fabric. Every Environment.
       </div>
 
     </div>
   </footer>
+
+  <script>
+    const translations = {
+      en: {
+        "nav.technology": "Technology",
+        "nav.product": "Product",
+        "nav.opportunity": "Opportunity",
+        "nav.markets": "Markets",
+        "nav.contact": "Contact",
+
+        "hero.eyebrow": "One Fabric. Every Environment.",
+        "hero.h1": "Adaptive textiles engineered for dynamic environments.",
+        "hero.description": "Amphimo is redefining performance fabrics with textiles that intelligently adapt to humidity, temperature, and environmental conditions in real time.",
+        "hero.card.title": "Waterproof Breathable Textile",
+        "hero.feature1.title": "Dynamic Pore Control",
+        "hero.feature1.desc": "Textile permeability shifts in response to moisture.",
+        "hero.feature2.title": "On-Demand Weather Protection",
+        "hero.feature2.desc": "Breathable when dry, waterproof when wet.",
+        "hero.feature3.title": "Seamless Manufacturing",
+        "hero.feature3.desc": "Integrates into current textile production systems.",
+        "hero.feature4.title": "Sustainable Innovation",
+        "hero.feature4.desc": "Reduces dependence on toxic, forever chemicals.",
+
+        "problem.title": "The Legacy Fabric Problem",
+        "problem.subtitle": "Existing waterproof fabrics force tradeoffs between comfort, protection, breathability, and sustainability.",
+        "problem.card1.title": "Performance Failure",
+        "problem.card1.desc": "25% of waterproof jackets fail to keep consumers dry over time.",
+        "problem.card2.title": "Breathability Myth",
+        "problem.card2.desc": "85% of \"waterproof breathable\" jackets are not truly breathable under typical environmental conditions.",
+        "problem.card3.title": "Chemical Hazard",
+        "problem.card3.desc": "75% of water-resistant products contain toxic, forever chemicals that are being increasingly regulated globally.",
+
+        "tech.title": "Adaptive Textile Platform Technology",
+        "tech.subtitle": "Amphimo textiles respond to numerous environmental stimuli.",
+        "tech.box1.title": "Environmental Stimuli",
+        "tech.box1.item1": "• pH",
+        "tech.box1.item2": "• Temperature",
+        "tech.box1.item3": "• Electricity",
+        "tech.box1.item4": "• Light",
+        "tech.box1.item5": "• Humidity",
+        "tech.box1.item6": "• Magnetism",
+        "tech.box2.title": "Key Capabilities",
+        "tech.box2.item1": "• Rapid response systems",
+        "tech.box2.item2": "• Passive shifting structure",
+        "tech.box2.item3": "• Eco-friendly materials",
+        "tech.box2.item4": "• Easy product maintenance",
+        "tech.box3.title": "Manufacturing Integration",
+        "tech.box3.item1": "• Integrates into existing textile manufacturing",
+        "tech.box3.item2": "• Versatile material compatibility",
+        "tech.box3.item3": "• Market-specific customization",
+        "tech.box3.item4": "• Scalable production pathways",
+
+        "product.eyebrow": "First Product",
+        "product.title": "Waterproof Breathable Textile",
+        "product.description": "A waterproof, breathable textile that dynamically adjusts permeability based on moisture exposure. The material alternates between breathable open-pore and waterproof closed-pore states.",
+        "product.point1.title": "Open-Pore Mode",
+        "product.point1.desc": "Enhanced breathability and airflow during dry conditions.",
+        "product.point2.title": "Closed-Pore Mode",
+        "product.point2.desc": "Increased waterproof protection during precipitation.",
+        "product.point3.title": "Dynamic Protection",
+        "product.point3.desc": "Real-time environmental adaptation without energy inputs.",
+        "product.point4.title": "Superior Comfort",
+        "product.point4.desc": "Reduced overheating and moisture buildup.",
+
+        "opportunity.title": "Venture Opportunity",
+        "opportunity.subtitle": "Amphimo targets multiple high-growth industries with scalable platform technology and regulatory tailwinds.",
+        "opportunity.stat1": "Annual R&D spending by top outdoor apparel companies.",
+        "opportunity.stat2": "Global market opportunity in high-performance outerwear.",
+        "opportunity.stat3.value": "Regulatory Shift",
+        "opportunity.stat3": "Forever chemical bans are accelerating demand for safer textile technologies worldwide.",
+
+        "markets.title": "Early Entry Markets",
+        "markets.subtitle": "Amphimo's adaptive materials platform can expand across healthcare, apparel, construction, and industrial markets.",
+        "markets.medical.title": "Medical: Protective, breathable medical wear",
+        "markets.medical.item1": "Patient comfort",
+        "markets.medical.item2": "Skin protection",
+        "markets.medical.item3": "Reduced irritation & contamination risk",
+        "markets.outdoor.title": "Outdoor Gear: Dynamic jackets & shells",
+        "markets.outdoor.item1": "User safety",
+        "markets.outdoor.item2": "Temperature regulation",
+        "markets.outdoor.item3": "Reduced camping packing weight",
+        "markets.construction.title": "Construction: Ventilated, waterproof building materials",
+        "markets.construction.item1": "Weather protection",
+        "markets.construction.item2": "Mold reduction",
+        "markets.construction.item3": "Improved energy-efficiency",
+        "markets.agriculture.title": "Agriculture: Weather resistant textiles",
+        "markets.agriculture.item1": "Moisture control",
+        "markets.agriculture.item2": "Weather protection",
+        "markets.agriculture.item3": "Environmentally friendly",
+        "markets.filtration.title": "Filtration: Dynamic pore-sized filters",
+        "markets.filtration.item1": "Tailored filtering",
+        "markets.filtration.item2": "Toxin free cleaning",
+        "markets.filtration.item3": "Long-lasting",
+        "markets.furniture.title": "Furniture: Comfortable protective covers",
+        "markets.furniture.item1": "Lasting comfort",
+        "markets.furniture.item2": "Moisture protection",
+        "markets.furniture.item3": "Temperature regulation",
+
+        "cta.title": "Building the Future of Adaptive Fabrics",
+        "cta.desc1": "Amphimo is seeking strategic partners, collaborators, manufacturers, researchers, and forward-thinking investors interested in the future of adaptive textile technology.",
+        "cta.desc2": "To discuss partnerships, pilot programs, licensing, investment opportunities, or career opportunities, reach out directly:",
+
+        "footer.copyright": "© 2026 Amphimo. All rights reserved.",
+        "footer.tagline": "One Fabric. Every Environment."
+      },
+      fr: {
+        "nav.technology": "Technologie",
+        "nav.product": "Produit",
+        "nav.opportunity": "Opportunité",
+        "nav.markets": "Marchés",
+        "nav.contact": "Contact",
+
+        "hero.eyebrow": "Un tissu. Chaque environnement.",
+        "hero.h1": "Textiles adaptatifs conçus pour des environnements dynamiques.",
+        "hero.description": "Amphimo redéfinit les tissus haute performance avec des textiles qui s'adaptent intelligemment à l'humidité, à la température et aux conditions environnementales en temps réel.",
+        "hero.card.title": "Textile imperméable respirant",
+        "hero.feature1.title": "Contrôle des pores dynamiques",
+        "hero.feature1.desc": "La perméabilité du textile se modifie en réponse à l'humidité.",
+        "hero.feature2.title": "Protection météo à la demande",
+        "hero.feature2.desc": "Respirant quand il fait sec, imperméable quand il pleut.",
+        "hero.feature3.title": "Fabrication fluide",
+        "hero.feature3.desc": "S'intègre dans les systèmes de production textile existants.",
+        "hero.feature4.title": "Innovation durable",
+        "hero.feature4.desc": "Réduit la dépendance aux produits chimiques toxiques et persistants.",
+
+        "problem.title": "Le problème des tissus traditionnels",
+        "problem.subtitle": "Les tissus imperméables existants imposent des compromis entre confort, protection, respirabilité et durabilité.",
+        "problem.card1.title": "Défaillance des performances",
+        "problem.card1.desc": "25 % des vestes imperméables ne parviennent pas à garder les consommateurs au sec à long terme.",
+        "problem.card2.title": "Le mythe de la respirabilité",
+        "problem.card2.desc": "85 % des vestes « imperméables respirantes » ne sont pas véritablement respirantes dans des conditions environnementales typiques.",
+        "problem.card3.title": "Danger chimique",
+        "problem.card3.desc": "75 % des produits imperméabilisants contiennent des produits chimiques toxiques et persistants, de plus en plus réglementés à l'échelle mondiale.",
+
+        "tech.title": "Technologie de plateforme textile adaptative",
+        "tech.subtitle": "Les textiles Amphimo répondent à de nombreux stimuli environnementaux.",
+        "tech.box1.title": "Stimuli environnementaux",
+        "tech.box1.item1": "• pH",
+        "tech.box1.item2": "• Température",
+        "tech.box1.item3": "• Électricité",
+        "tech.box1.item4": "• Lumière",
+        "tech.box1.item5": "• Humidité",
+        "tech.box1.item6": "• Magnétisme",
+        "tech.box2.title": "Capacités clés",
+        "tech.box2.item1": "• Systèmes à réponse rapide",
+        "tech.box2.item2": "• Structure à déplacement passif",
+        "tech.box2.item3": "• Matériaux écologiques",
+        "tech.box2.item4": "• Entretien facile du produit",
+        "tech.box3.title": "Intégration à la fabrication",
+        "tech.box3.item1": "• Intégration aux systèmes de fabrication textile existants",
+        "tech.box3.item2": "• Compatibilité polyvalente des matériaux",
+        "tech.box3.item3": "• Personnalisation par marché",
+        "tech.box3.item4": "• Voies de production évolutives",
+
+        "product.eyebrow": "Premier produit",
+        "product.title": "Textile imperméable respirant",
+        "product.description": "Un textile imperméable et respirant qui ajuste dynamiquement la perméabilité en fonction de l'exposition à l'humidité. Le matériau alterne entre des états à pores ouverts respirants et à pores fermés imperméables.",
+        "product.point1.title": "Mode pores ouverts",
+        "product.point1.desc": "Respirabilité et flux d'air améliorés par temps sec.",
+        "product.point2.title": "Mode pores fermés",
+        "product.point2.desc": "Protection imperméable accrue lors des précipitations.",
+        "product.point3.title": "Protection dynamique",
+        "product.point3.desc": "Adaptation environnementale en temps réel sans apport d'énergie.",
+        "product.point4.title": "Confort supérieur",
+        "product.point4.desc": "Réduction de la surchauffe et de l'accumulation d'humidité.",
+
+        "opportunity.title": "Opportunité de capital-risque",
+        "opportunity.subtitle": "Amphimo cible plusieurs industries à forte croissance grâce à une technologie de plateforme évolutive et des tailwinds réglementaires.",
+        "opportunity.stat1": "Dépenses annuelles de R&D des principales entreprises de vêtements de plein air.",
+        "opportunity.stat2": "Opportunité de marché mondiale dans les vêtements de sport haute performance.",
+        "opportunity.stat3.value": "Évolution réglementaire",
+        "opportunity.stat3": "Les interdictions de produits chimiques persistants accélèrent la demande de technologies textiles plus sûres à l'échelle mondiale.",
+
+        "markets.title": "Marchés d'entrée prioritaires",
+        "markets.subtitle": "La plateforme de matériaux adaptatifs d'Amphimo peut s'étendre à travers les marchés de la santé, du vêtement, de la construction et de l'industrie.",
+        "markets.medical.title": "Médical : vêtements médicaux protecteurs et respirants",
+        "markets.medical.item1": "Confort des patients",
+        "markets.medical.item2": "Protection cutanée",
+        "markets.medical.item3": "Réduction des irritations et du risque de contamination",
+        "markets.outdoor.title": "Équipement outdoor : vestes et coques dynamiques",
+        "markets.outdoor.item1": "Sécurité de l'utilisateur",
+        "markets.outdoor.item2": "Régulation de la température",
+        "markets.outdoor.item3": "Poids de camping réduit",
+        "markets.construction.title": "Construction : matériaux imperméables et ventilés",
+        "markets.construction.item1": "Protection contre les intempéries",
+        "markets.construction.item2": "Réduction des moisissures",
+        "markets.construction.item3": "Amélioration de l'efficacité énergétique",
+        "markets.agriculture.title": "Agriculture : textiles résistants aux intempéries",
+        "markets.agriculture.item1": "Contrôle de l'humidité",
+        "markets.agriculture.item2": "Protection contre les intempéries",
+        "markets.agriculture.item3": "Respectueux de l'environnement",
+        "markets.filtration.title": "Filtration : filtres à taille de pores dynamique",
+        "markets.filtration.item1": "Filtrage adapté",
+        "markets.filtration.item2": "Nettoyage sans toxines",
+        "markets.filtration.item3": "Longue durée de vie",
+        "markets.furniture.title": "Ameublement : housses protectrices confortables",
+        "markets.furniture.item1": "Confort durable",
+        "markets.furniture.item2": "Protection contre l'humidité",
+        "markets.furniture.item3": "Régulation de la température",
+
+        "cta.title": "Construire l'avenir des tissus adaptatifs",
+        "cta.desc1": "Amphimo recherche des partenaires stratégiques, des collaborateurs, des fabricants, des chercheurs et des investisseurs avant-gardistes intéressés par l'avenir de la technologie des textiles adaptatifs.",
+        "cta.desc2": "Pour discuter de partenariats, de programmes pilotes, de licences, d'opportunités d'investissement ou de carrière, contactez-nous directement :",
+
+        "footer.copyright": "© 2026 Amphimo. Tous droits réservés.",
+        "footer.tagline": "Un tissu. Chaque environnement."
+      }
+    };
+
+    function setLanguage(lang) {
+      var t = translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        var key = el.getAttribute('data-i18n');
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.documentElement.lang = lang;
+      document.title = lang === 'fr'
+        ? 'Amphimo | Un tissu. Chaque environnement.'
+        : 'Amphimo | One Fabric. Every Environment.';
+      var btn = document.getElementById('lang-toggle');
+      btn.textContent = lang === 'fr' ? 'EN' : 'FR';
+      btn.setAttribute('aria-label',
+        lang === 'fr' ? 'Switch to English' : 'Passer en français');
+      localStorage.setItem('amphimo-lang', lang);
+    }
+
+    document.getElementById('lang-toggle').addEventListener('click', function() {
+      var current = localStorage.getItem('amphimo-lang') || 'en';
+      setLanguage(current === 'en' ? 'fr' : 'en');
+    });
+
+    setLanguage(localStorage.getItem('amphimo-lang') || 'en');
+  </script>
 
 </body>
 </html>
